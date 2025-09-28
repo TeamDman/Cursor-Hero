@@ -31,7 +31,7 @@ app_icons_bevy_example=trace,
             .build(),
     );
     app.add_plugins(WorkerPlugin {
-        config: WorkerConfig::<ThreadboundMessage, GameboundMessage, ()> {
+        config: WorkerConfig::<ThreadboundMessage, GameboundMessage, (), _,_,_> {
             name: "ui_snapshot".to_string(),
             is_ui_automation_thread: true,
             handle_threadbound_message,

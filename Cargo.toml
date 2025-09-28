@@ -1,10 +1,11 @@
 [package]
 name = "cursor_hero"
 version = "0.5.0"
-edition = "2021"
+edition.workspace = true
 
 [workspace]
 members = ["crates/*", "other/gamepad_hell",  "other/uparrow-enter"]
+package.edition = "2024"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 

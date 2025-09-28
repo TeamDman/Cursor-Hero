@@ -1,4 +1,3 @@
-#![feature(let_chains)]
 
 pub mod cube_tool;
 pub mod default_wheel_tool;

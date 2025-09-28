@@ -24,6 +24,8 @@ impl std::fmt::Display for Error {
         }
     }
 }
+unsafe impl Send for Error {} // this broke updating from rust 2021 to 2024 so I added this :P might not be correct
+unsafe impl Sync for Error {} // this broke updating from rust 2021 to 2024 so I added this :P might not be correct
 impl std::error::Error for Error {}
 impl Error {
     pub fn from_win32() -> Self {

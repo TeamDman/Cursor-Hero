@@ -1,4 +1,3 @@
-#![feature(let_chains)]
 
 pub mod cursor_click_plugin;
 pub mod cursor_hover_plugin;
